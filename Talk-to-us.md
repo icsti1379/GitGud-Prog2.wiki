@@ -3,7 +3,7 @@ Here are the main channels we're running currently, we'd love to hear from you o
 
 ## GitHub
 
-[gitgudP2 issues](https://github.com/Syoxx/gitgudP2/issues)
+[gitgudP2 issues](https://github.com/icsti1379/GitGud-Prog2/issues)
 
 If you spot a bug, then please raise an issue in our main GitHub project; likewise if you have developed a cool new feature or improvement in your gitgudP2 fork, then send us a pull request!
 
