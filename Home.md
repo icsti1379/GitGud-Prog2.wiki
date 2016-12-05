@@ -15,4 +15,6 @@ This wiki is the main source of documentation for **developers** working with (o
 
 Check out our [Talk to us](https://github.com/icsti1379/GitGud-Prog2/wiki/Talk-to-us) page for different ways of getting in touch.
 
-## Want to know what we are working on? Visit our [Trello] (https://trello.com/b/Rk5DNXav/projekt-programmierung-2) board!
+## Want to know what we are working on?
+
+Visit our [Trello] (https://trello.com/b/Rk5DNXav/projekt-programmierung-2) board!
